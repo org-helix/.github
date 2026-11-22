@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Report a security problem
+    url: https://github.com/org-helix/.github/blob/main/SECURITY.md
+    about: Report vulnerabilities privately, never in a public issue.
+  - name: Contributing guide
+    url: https://github.com/org-helix/.github/blob/main/CONTRIBUTING.md
+    about: How to report, suggest and send changes to Helix projects.

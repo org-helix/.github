@@ -1,0 +1,26 @@
+name: Idea
+description: Suggest a feature or an improvement.
+labels: [enhancement]
+body:
+  - type: markdown
+    attributes:
+      value: Thank you for the suggestion. You can write in English or French.
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem would it solve?
+      description: Who has this problem, and what do they do today without it?
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: What do you suggest?
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Other options you considered
+    validations:
+      required: false
