@@ -1,6 +1,6 @@
 # Contributing to Helix
 
-Thank you for helping. Helix builds public-good software for schools, clinics and the people they serve, and every report, idea and change makes it better for them.
+Thank you for helping. Helix builds free, open source software for every use, developers and computer science first, and every report, idea and change makes it better for the people who use it.
 
 This guide applies to every Helix repository. A repository may add its own instructions in its README (how to build, test and release it); read them before you start.
 

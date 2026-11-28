@@ -1,6 +1,6 @@
 # Code of conduct
 
-Helix builds software for and with communities that are often left out. We want taking part in Helix to feel the same way: welcoming, whoever you are and whatever your experience.
+Helix builds software in the open, for and with the people who use it. We want taking part in Helix to feel welcoming, whoever you are and whatever your experience.
 
 This code applies in every Helix space: repositories, issues, pull requests, discussions, and anywhere you represent Helix.
 
