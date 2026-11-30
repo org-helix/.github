@@ -14,10 +14,12 @@ Free, open source software for developers and anyone who works with computers. N
 | --- | --- | --- |
 | [**netlix**](https://github.com/org-helix/netlix) | A network simulator: draw a topology, set IP addresses, and watch every frame of a ping. [Download](https://github.com/org-helix/netlix/releases/latest) | Windows, macOS, Linux |
 | [**Survix**](https://github.com/org-helix/survix) | Write surveys on a phone, offline, and keep them there. Export them as JSON or Markdown when you need them. [Download the APK](https://github.com/org-helix/survix/releases/latest) | Android 7.0 or newer |
+| [**merces**](https://github.com/org-helix/merces) | A 3D dashboard of four AI agents that read the markets and hand you one trading plan a day, or tell you to sit it out. Decision support, not financial advice; tracked on paper only. In development, built from source for now. | Windows, macOS, Linux |
+| [**hShare**](https://github.com/org-helix/hshare) | Share your screen or send a file to another computer on the same network, with a 6-digit code. [Download](https://github.com/org-helix/hshare/releases/latest) | Linux |
 | [**codix**](https://github.com/org-helix/codix) | A plain, fast code editor with a terminal, a command palette and extensions. In development, no download yet. | Windows, macOS, Linux |
-| [**helix-website**](https://github.com/org-helix/helix-website) | The Helix website and its [apps gallery](https://org-helix.github.io/helix-website/apps/). Static, with no cookies and no analytics. | Any browser |
+| [**helix-website**](https://github.com/org-helix/helix-website) | The Helix website and its [apps gallery](https://openhelix.dev/apps/). Static, with no cookies and no analytics. | Any browser |
 
-Every Helix project is free software under the [GNU GPL, version 3](https://www.gnu.org/licenses/gpl-3.0.html), comes in French and English, and works without an account or a connection.
+Every Helix project is free and open source software, comes in French and English, and needs no account. Each repository states its own licence: most are under the [GNU GPL, version 3](https://www.gnu.org/licenses/gpl-3.0.html), and hShare, which grew out of [KShare](https://github.com/ArsenArsen/KShare), keeps its [MIT licence](https://github.com/org-helix/hshare/blob/main/LICENSE).
 
 ## Get involved
 
@@ -25,6 +27,6 @@ Every Helix project is free software under the [GNU GPL, version 3](https://www.
 - [**Code of conduct**](https://github.com/org-helix/.github/blob/main/CODE_OF_CONDUCT.md): how we treat each other.
 - [**Security policy**](https://github.com/org-helix/.github/blob/main/SECURITY.md): report a vulnerability privately.
 
-[Website](https://org-helix.github.io/helix-website/) · [All apps](https://org-helix.github.io/helix-website/apps/) · [All repositories](https://github.com/orgs/org-helix/repositories)
+[Website](https://openhelix.dev/) · [All apps](https://openhelix.dev/apps/) · [All repositories](https://github.com/orgs/org-helix/repositories)
 
 > No tracking, no ads, no lock-in. Built in the open with the people who use it.
