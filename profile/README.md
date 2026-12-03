@@ -13,15 +13,15 @@ Free software for every use, native and respectful: no account with us, no track
 | App | What it does | Runs on |
 | --- | --- | --- |
 | [**netlix**](https://github.com/org-helix/netlix) | A network simulator: draw a topology, set IP addresses, and watch every frame of a ping. [Download](https://github.com/org-helix/netlix/releases/latest) | Windows, macOS, Linux |
-| [**Survix**](https://github.com/org-helix/survix) | Write surveys on a phone, offline, and keep them there. Export them as JSON or Markdown when you need them. [Download the APK](https://github.com/org-helix/survix/releases/latest) | Android 7.0 or newer |
+| [**survix**](https://github.com/org-helix/survix) | Write surveys on a phone, offline, and keep them there. Export them as JSON or Markdown when you need them. [Download the APK](https://github.com/org-helix/survix/releases/latest) | Android 7.0 or newer |
 | [**merces**](https://github.com/org-helix/merces) | A 3D dashboard of four AI agents that read the markets and hand you one trading plan a day, or tell you to sit it out. Decision support, not financial advice; tracked on paper only. In development, built from source for now. | Windows, macOS, Linux |
-| [**hShare**](https://github.com/org-helix/hshare) | Share your screen or send a file to another computer on the same network, with a 6-digit code. [Download](https://github.com/org-helix/hshare/releases/latest) | Linux |
+| [**hshare**](https://github.com/org-helix/hshare) | Share your screen or send a file to another computer on the same network, with a 6-digit code. [Download](https://github.com/org-helix/hshare/releases/latest) | Linux |
 | [**codix**](https://github.com/org-helix/codix) | A plain, fast code editor with a terminal, a command palette and extensions. [Download](https://github.com/org-helix/codix/releases/latest) | Windows, macOS, Linux |
 | [**hertx**](https://github.com/org-helix/hertx) | A beat-making studio: channel rack, patterns, mixer and WAV export. [Download](https://github.com/org-helix/hertx/releases/latest) | Windows, macOS, Linux |
-| [**Almaex**](https://github.com/org-helix/Almaex) | A study suite: notes, planning and study systems, synced through your own server. [Download](https://github.com/org-helix/Almaex/releases/latest) | Android, Windows, macOS, Linux |
+| [**almaex**](https://github.com/org-helix/almaex) | A study suite: notes, planning and study systems, synced through your own server. [Download](https://github.com/org-helix/almaex/releases/latest) | Android, Windows, macOS, Linux |
 | [**helix-website**](https://github.com/org-helix/helix-website) | The Helix website and its [apps gallery](https://openhelix.dev/apps/). Static, with no cookies and no analytics. | Any browser |
 
-Every Helix project is free and open source software, with no Helix account and no tracking. Most work offline; some need a network for what they do: Almaex syncs with a server you host yourself, merces reads the markets (its demo mode needs no connection) and hShare shares over your local network. Each repository states its own licence: most are under the [GNU GPL, version 3](https://www.gnu.org/licenses/gpl-3.0.html), and hShare, which grew out of [KShare](https://github.com/ArsenArsen/KShare), keeps its [MIT licence](https://github.com/org-helix/hshare/blob/main/LICENSE).
+Every Helix project is free and open source software, with no Helix account and no tracking. Most work offline; some need a network for what they do: almaex syncs with a server you host yourself, merces reads the markets (its demo mode needs no connection) and hshare shares over your local network. Each repository states its own licence: most are under the [GNU GPL, version 3](https://www.gnu.org/licenses/gpl-3.0.html), and hshare, which grew out of [KShare](https://github.com/ArsenArsen/KShare), keeps its [MIT licence](https://github.com/org-helix/hshare/blob/main/LICENSE).
 
 ## Get involved
 
