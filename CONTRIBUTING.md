@@ -25,7 +25,7 @@ To report a security problem, do **not** open an issue: follow the [security pol
 
 ### Conventions shared by every project
 
-- **Privacy is not negotiable.** No analytics, no ads, no trackers, no third-party requests, no Helix account. Apps work offline whenever the use allows, and one that works offline today must keep doing so.
+- **Privacy is not negotiable.** No analytics, no ads, no trackers, no third-party requests, no Helix account (the one exception is almaex’s shared server, joined by choice; hosting your own stays possible). Apps work offline whenever the use allows, and one that works offline today must keep doing so.
 - **French and English, always.** Every user-facing text is written in both languages, in the same change.
 - **Accessible by default.** Text and background colours meet WCAG AA; tests check it. Interactive elements are reachable by keyboard and labelled for screen readers.
 - **Helix design.** Colours come only from the Helix palette, defined in one place per project (`HelixPalette.kt`, `theme.rs`, `theme.css`). Type is Bricolage Grotesque for titles and Geist for text. No drop shadows.
